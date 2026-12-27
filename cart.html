@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Cart | FeastExpress</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">🍽️ Feast<span>Express</span></a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="deals.html">Deals</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="faq.html">FAQs</a>
+        <a href="cart.html" class="cart-link">🛒 Cart <span class="cart-count hidden">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1>Your Cart</h1>
+        <p>Review your items, change quantities and apply a promo code.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+
+        <!-- Shown when the cart is empty -->
+        <div class="card empty-state hidden" id="cart-empty">
+          <span>🛒</span>
+          <h3>Your cart is empty</h3>
+          <p>Looks like you haven't added anything yet. Let's fix that!</p>
+          <a href="menu.html" class="btn">Browse the Menu</a>
+        </div>
+
+        <div class="cart-layout" id="cart-layout">
+          <!-- Cart items -->
+          <div class="card">
+            <div class="cart-header">
+              <h3 style="margin: 0;">Cart Items <small id="item-count" style="color: var(--muted); font-weight: 400;"></small></h3>
+              <button type="button" class="link-btn" id="clear-cart">Clear cart</button>
+            </div>
+            <div id="cart-items"></div>
+            <a href="menu.html" class="link-btn" style="display: inline-block; margin-top: 16px;">← Continue shopping</a>
+          </div>
+
+          <!-- Price calculator -->
+          <aside class="card summary-card">
+            <h3>Order Summary</h3>
+
+            <form class="promo-form" id="promo-form">
+              <input type="text" id="promo-input" placeholder="Promo code" aria-label="Promo code">
+              <button type="submit" class="btn btn-sm">Apply</button>
+            </form>
+            <p class="form-msg" id="promo-msg"></p>
+
+            <div class="summary-lines">
+              <div class="summary-line"><span>Subtotal</span><span id="sum-subtotal">Rs. 0</span></div>
+              <div class="summary-line discount hidden" id="discount-row">
+                <span id="discount-label">Discount</span><span id="sum-discount">Rs. 0</span>
+              </div>
+              <div class="summary-line"><span>Delivery fee</span><span id="sum-delivery">Rs. 0</span></div>
+              <div class="summary-line total"><span>Total</span><span id="sum-total">Rs. 0</span></div>
+            </div>
+
+            <p class="delivery-note" id="delivery-note"></p>
+            <a href="checkout.html" class="btn btn-block">Proceed to Checkout →</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo">🍽️ Feast<span>Express</span></a>
+        <p>Fresh, tasty food delivered fast. Burgers, pizza, desi meals, snacks, drinks and desserts, all in one place.</p>
+      </div>
+      <div>
+        <h4>Order</h4>
+        <a href="menu.html">Menu</a>
+        <a href="deals.html">Special Deals</a>
+        <a href="cart.html">My Cart</a>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="faq.html">FAQs</a>
+      </div>
+      <div>
+        <h4>Visit Us</h4>
+        <p>📍 Korangi Creek, Karachi</p>
+        <p>📞 0300-1234567</p>
+        <p>🕐 Daily, 11:00 AM – 1:00 AM</p>
+      </div>
+    </div>
+    <p class="copyright">© <span class="year">2026</span> FeastExpress · ICT Project by Zainab Faisal, Muhammad Danyal Usman &amp; Alyaan Udin · IoBM</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/orders.js"></script>
+</body>
+</html>
