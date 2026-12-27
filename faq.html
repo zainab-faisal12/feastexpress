@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQs | FeastExpress</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">🍽️ Feast<span>Express</span></a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="deals.html">Deals</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="faq.html">FAQs</a>
+        <a href="cart.html" class="cart-link">🛒 Cart <span class="cart-count hidden">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1>Frequently Asked Questions</h1>
+        <p>Quick answers about ordering, delivery and payment.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container faq-wrap">
+        <input type="search" id="faq-search" class="faq-search" placeholder="🔍 Search questions…" aria-label="Search FAQs">
+
+        <!-- Ordering -->
+        <h3 class="faq-group-title">🛒 Ordering</h3>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">How do I place an order?</button>
+          <div class="faq-answer"><p>Go to the Menu or Special Deals page, click "Add to Cart" on the dishes you want, then open your cart and click "Proceed to Checkout". Fill in your delivery details, choose a payment method and click "Place Order".</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">Can I change the quantity of an item in my cart?</button>
+          <div class="faq-answer"><p>Yes. On the Cart page, use the + and − buttons to increase or decrease the quantity, or click ✕ to remove an item completely. Your total updates automatically.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">Will my cart be saved if I close the website?</button>
+          <div class="faq-answer"><p>Yes. Your cart is saved in your browser, so the items will still be there when you come back on the same device and browser.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">Do I need to create an account?</button>
+          <div class="faq-answer"><p>No account is needed. Just enter your name, phone number and address at checkout.</p></div>
+        </div>
+
+        <!-- Delivery -->
+        <h3 class="faq-group-title">🛵 Delivery</h3>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">How long does delivery take?</button>
+          <div class="faq-answer"><p>Most orders arrive within 30–45 minutes. During busy times like weekends and Ramadan iftar hours it may take a little longer.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">How much is the delivery fee?</button>
+          <div class="faq-answer"><p>Delivery costs Rs. 150. Delivery is FREE on orders of Rs. 2,500 or more (after discounts).</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">Which cities do you deliver to?</button>
+          <div class="faq-answer"><p>We currently deliver in Karachi, Lahore, Islamabad, Rawalpindi and Hyderabad.</p></div>
+        </div>
+
+        <!-- Payment & deals -->
+        <h3 class="faq-group-title">💳 Payment &amp; Deals</h3>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">What payment methods do you accept?</button>
+          <div class="faq-answer"><p>You can pay with Cash on Delivery, Card on Delivery (our rider brings a card machine) or a mobile wallet such as JazzCash or Easypaisa.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">How do I use a promo code?</button>
+          <div class="faq-answer"><p>Type your code (for example FEAST10) in the "Promo code" box on the Cart page and click Apply. The discount is shown in your order summary.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">Can I use a promo code on a combo deal?</button>
+          <div class="faq-answer"><p>Yes! Promo codes apply to your whole cart, including combo deals, so you save even more.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">What if something is wrong with my order?</button>
+          <div class="faq-answer"><p>We're sorry! Please contact us through the <a href="contact.html">Contact Us</a> page or call 0300-1234567 with your Order ID and we'll make it right.</p></div>
+        </div>
+
+        <p class="empty-state hidden" id="faq-none">No questions match your search. Try another word, or <a href="contact.html">ask us directly</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo">🍽️ Feast<span>Express</span></a>
+        <p>Fresh, tasty food delivered fast. Burgers, pizza, desi meals, snacks, drinks and desserts, all in one place.</p>
+      </div>
+      <div>
+        <h4>Order</h4>
+        <a href="menu.html">Menu</a>
+        <a href="deals.html">Special Deals</a>
+        <a href="cart.html">My Cart</a>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="faq.html">FAQs</a>
+      </div>
+      <div>
+        <h4>Visit Us</h4>
+        <p>📍 Korangi Creek, Karachi</p>
+        <p>📞 0300-1234567</p>
+        <p>🕐 Daily, 11:00 AM – 1:00 AM</p>
+      </div>
+    </div>
+    <p class="copyright">© <span class="year">2026</span> FeastExpress · ICT Project by Zainab Faisal, Muhammad Danyal Usman &amp; Alyaan Udin · IoBM</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/info.js"></script>
+</body>
+</html>
